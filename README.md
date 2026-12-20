@@ -61,4 +61,4 @@ Com a chave `FIRECRAWL_API_KEY` já no ambiente e autorização para usar o serv
 
 O kit local consulta o `robots.txt` do site em cada destino de rede e recusa destinos privados ou respostas indisponíveis. O corpo recebido precisa ser HTML. Páginas que dependem de JavaScript, login ou seleção manual do conteúdo podem retornar texto parcial ou erro. A limpeza é heurística. Confira na fonte as passagens que você pretende citar.
 
-Grátis no [arckhe](https://arckhe), direto na internet.
+Grátis no [arckhe](https://github.com/linnoff88-dev/arckhe-pagina-limpa), direto na internet.
