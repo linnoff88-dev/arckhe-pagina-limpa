@@ -2,13 +2,13 @@
 
 [Português](README.md) · [English](README.en.md) · [Español](README.es.md)
 
-[![Página Limpa](guia/assets/banner-es.jpg)](https://inematds.github.io/pagina-limpa/guia/es/)
+[![Página Limpa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pagina-limpa/guia/es/)
 
 ## Qué es
 
 Con Página Limpa puedes darle a tu IA el texto principal de páginas públicas. El lector separa el cuerpo de la página de elementos habituales de navegación, como los menús y los avisos de cookies. El resultado se entrega en Markdown, un formato de texto que conserva los títulos, las listas y los enlaces, e incluye metadatos cuando la página los proporciona. El kit se ejecuta en tu computadora con Python y acceso a internet.
 
-[Guía y hoja de ruta](https://inematds.github.io/pagina-limpa/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Kit](pagina_limpa/)
+[Guía y hoja de ruta](https://linnoff88-dev.github.io/arckhe-pagina-limpa/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Kit](pagina_limpa/)
 
 Las tres perspectivas están disponibles. La guía presenta la hoja de ruta, el playbook explica cómo construir el proyecto y el kit incluye el código y las pruebas.
 
@@ -18,13 +18,13 @@ Las tres perspectivas están disponibles. La guía presenta la hoja de ruta, el 
 
 ## Instalación técnica
 
-Necesitas Python 3.10 o posterior, Git y acceso a las páginas públicas de la muestra. La única dependencia del kit es Beautiful Soup. Descarga el kit desde el repositorio. La [guía en línea](https://inematds.github.io/pagina-limpa/guia/es/) presenta ejemplos ilustrados. Ejecuta el kit en una computadora.
+Necesitas Python 3.10 o posterior, Git y acceso a las páginas públicas de la muestra. La única dependencia del kit es Beautiful Soup. Descarga el kit desde el repositorio. La [guía en línea](https://linnoff88-dev.github.io/arckhe-pagina-limpa/guia/es/) presenta ejemplos ilustrados. Ejecuta el kit en una computadora.
 
 ## El proceso de principio a fin
 
 | Paso | Comando | Quién |
 |---|---|---|
-| 1. Descargar | `git clone https://github.com/inematds/pagina-limpa && cd pagina-limpa` | Tú |
+| 1. Descargar | `git clone https://github.com/linnoff88-dev/arckhe-pagina-limpa && cd pagina-limpa` | Tú |
 | 2. Preparar | `python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt` | Tú |
 | 3. Ejecutar las pruebas | `.venv/bin/python -m unittest discover -s tests` | Script |
 | 4. Leer una página | `.venv/bin/python -m pagina_limpa https://example.com/` | Tú o tu agente |
@@ -55,10 +55,10 @@ Abre una sesión nueva de tu agente y pídele que use la herramienta `pagina_lim
 
 El [informe del 20/12/2026](bancada/RELATORIO.md) compara HTML y Markdown con el mismo contador, incluye los tiempos y muestra cuáles de los fragmentos esperados se conservaron. Para repetir la prueba en un entorno de pruebas, instala `tiktoken` en el entorno virtual y ejecuta `.venv/bin/python -m bancada.medir --saida bancada/minha-rodada.json`. El contador solo se utiliza en el banco de pruebas.
 
-Con la clave `FIRECRAWL_API_KEY` ya configurada en el entorno y autorización para usar el servicio, puedes invocar el adaptador que INEMA probó el 20/12/2026 con `.venv/bin/python -m pagina_limpa --motor firecrawl https://example.com/`. La opción envía la URL a Firecrawl. El informe explica la prueba y sus límites. El proveedor documenta el [despliegue en infraestructura propia con Docker](https://docs.firecrawl.dev/contributing/self-host), que quedó fuera de las pruebas.
+Con la clave `FIRECRAWL_API_KEY` ya configurada en el entorno y autorización para usar el servicio, puedes invocar el adaptador que ARCKHÉ AI probó el 20/12/2026 con `.venv/bin/python -m pagina_limpa --motor firecrawl https://example.com/`. La opción envía la URL a Firecrawl. El informe explica la prueba y sus límites. El proveedor documenta el [despliegue en infraestructura propia con Docker](https://docs.firecrawl.dev/contributing/self-host), que quedó fuera de las pruebas.
 
 ### Límites de lectura
 
 El kit local consulta el `robots.txt` del sitio en cada destino de red y rechaza los destinos privados o las respuestas no disponibles. El cuerpo de la respuesta debe estar en HTML. Las páginas que dependen de JavaScript, del inicio de sesión o de la selección manual del contenido pueden devolver texto parcial o generar un error. La limpieza usa heurísticas. Verifica en la fuente los pasajes que quieras citar.
 
-Gratis en [inema.club](https://inema.club), directamente en internet.
+Gratis en [arckhe](https://arckhe), directamente en internet.

@@ -2,13 +2,13 @@
 
 [Português](README.md) · [English](README.en.md) · [Español](README.es.md)
 
-[![Página Limpa](guia/assets/banner-en.jpg)](https://inematds.github.io/pagina-limpa/guia/en/)
+[![Página Limpa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pagina-limpa/guia/en/)
 
 ## What it does
 
 Use Página Limpa to give your AI the main text from public web pages. The reader separates the main content from common navigation elements such as menus and cookie notices. It returns Markdown, a text format that preserves headings, lists, and links, and includes metadata when the page provides it. The kit runs on your computer with Python and an internet connection.
 
-[Guide and Roadmap](https://inematds.github.io/pagina-limpa/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Kit](pagina_limpa/)
+[Guide and Roadmap](https://linnoff88-dev.github.io/arckhe-pagina-limpa/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Kit](pagina_limpa/)
 
 The guide includes the roadmap, the playbook walks you through building the tool, and the kit includes the code and tests.
 
@@ -18,13 +18,13 @@ The guide includes the roadmap, the playbook walks you through building the tool
 
 ## Installation
 
-You’ll need Python 3.10 or later, Git, and access to the public pages used in the examples. Beautiful Soup is the kit’s only dependency. Download the kit from the repository and run it on your computer. The [online guide](https://inematds.github.io/pagina-limpa/guia/en/) includes illustrated examples.
+You’ll need Python 3.10 or later, Git, and access to the public pages used in the examples. Beautiful Soup is the kit’s only dependency. Download the kit from the repository and run it on your computer. The [online guide](https://linnoff88-dev.github.io/arckhe-pagina-limpa/guia/en/) includes illustrated examples.
 
 ## The process from start to finish
 
 | Step | Command | Who |
 |---|---|---|
-| 1. Download | `git clone https://github.com/inematds/pagina-limpa && cd pagina-limpa` | You |
+| 1. Download | `git clone https://github.com/linnoff88-dev/arckhe-pagina-limpa && cd pagina-limpa` | You |
 | 2. Set up | `python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt` | You |
 | 3. Run the tests | `.venv/bin/python -m unittest discover -s tests` | Script |
 | 4. Read a page | `.venv/bin/python -m pagina_limpa https://example.com/` | You or your agent |
@@ -55,10 +55,10 @@ Open a new agent session and ask your agent to call `pagina_limpa` with `https:/
 
 The [December 20, 2026 report](bancada/RELATORIO.md) compares HTML and Markdown using the same token counter, reports timings, and shows which expected passages the tool retained. To repeat the benchmark in a test environment, install `tiktoken` in the virtual environment and run `.venv/bin/python -m bancada.medir --saida bancada/minha-rodada.json`. Only the benchmark requires the token counter.
 
-With `FIRECRAWL_API_KEY` already set in your environment and permission to use the service, you can run the adapter INEMA tested on December 20, 2026, with `.venv/bin/python -m pagina_limpa --motor firecrawl https://example.com/`. This option sends the URL to Firecrawl. The report describes the test and its limits. Firecrawl documents [self-hosting with Docker](https://docs.firecrawl.dev/contributing/self-host), which was outside the scope of the benchmark.
+With `FIRECRAWL_API_KEY` already set in your environment and permission to use the service, you can run the adapter ARCKHÉ AI tested on December 20, 2026, with `.venv/bin/python -m pagina_limpa --motor firecrawl https://example.com/`. This option sends the URL to Firecrawl. The report describes the test and its limits. Firecrawl documents [self-hosting with Docker](https://docs.firecrawl.dev/contributing/self-host), which was outside the scope of the benchmark.
 
 ### Reading limits
 
 The local kit checks the site’s `robots.txt` at each network destination and rejects private destinations or unavailable responses. The response body must be HTML. Pages that rely on JavaScript, require a login, or require manual content selection may return partial text or an error. The tool uses heuristics to extract the main text. Check any passages you plan to quote against the original source.
 
-Guide and kit free at [inema.club](https://inema.club).
+Guide and kit free at [arckhe](https://arckhe).
